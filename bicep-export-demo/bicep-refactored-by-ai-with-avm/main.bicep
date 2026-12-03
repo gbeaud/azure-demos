@@ -233,6 +233,7 @@ module webApp 'br/public:avm/res/web/site:0.24.0' = {
     }
     siteConfig: {
       linuxFxVersion: linuxFxVersion
+      netFrameworkVersion: 'v4.0' // match existing (AVM default: v4.6)
       alwaysOn: false // F1 does not support Always On (AVM default: true)
       minTlsVersion: '1.2'
       ftpsState: 'FtpsOnly'

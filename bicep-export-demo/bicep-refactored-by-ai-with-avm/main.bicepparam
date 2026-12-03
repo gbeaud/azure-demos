@@ -8,6 +8,7 @@ param namePrefix = 'bicepdemo'
 param regionCode = 'swec-01'
 param tags = {
   environment: 'demo'
+  demo: '4'
   purpose: 'bicep-export-demo'
   managedBy: 'bicep'
 }
